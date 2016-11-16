@@ -70,4 +70,19 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 ### Generating digital ocean token
  follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
 
+# **Hungryhippos Automation Setup and execution**
+
+1) Copy Hungryhippos automation folder to any location
+
+2) Open vagrant_functions.rb and assign your digital ocean token to  variable provider.token
+
+## start execution
+ ./vagrant_init_caller.sh arg1 arg2 arg3
+
+ where arg1 = number of nodes to be created
+       arg2 = number of zookeeper
+       arg3 = digital_ocean or virtual_box 
+
+
+ 
 
