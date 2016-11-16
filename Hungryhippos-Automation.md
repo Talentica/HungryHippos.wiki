@@ -17,7 +17,7 @@
 ### Installing ruby
 sudo apt-get install ruby-full
 
-## Configuring Chef-solo
+### Configuring Chef-solo
   Reference: https://www.youtube.com/watch?v=13CqboU0ijI
 
 1) Install chef with single command line
@@ -26,7 +26,7 @@ sudo apt-get install ruby-full
 2) check chef-solo installation version
    chef-solo -v
 
-## Configuring Vagrant
+### Configuring Vagrant
     Reference: https://www.digitalocean.com/community/tutorials/how-to-use-digitalocean-as-your-provider-in-vagrant-on-an-ubuntu-12-10-vps
 
 1) installation of virtual box
@@ -43,15 +43,15 @@ sudo apt-get install ruby-full
 
 5) sudo dpkg-reconfigure virtualbox-dkms
 
-## Generate ssh key
+### Generate ssh key
    ssh-keygen -t rsa
 
-## Installing vagrant-digitalocean plugin
+### Installing vagrant-digitalocean plugin
 1) vagrant plugin install vagrant-digitalocean
 
 2) vagrant box add digital_ocean https://github.com/smdahlen/vagrant-digitalocean/raw/master/box/digital_ocean.box
 
-## Installing Mysql
+### Installing Mysql
 Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04
 
 1) sudo apt-get update
@@ -67,7 +67,7 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 
    GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
 
-## Generating digital ocean token
+### Generating digital ocean token
  follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
 
 
