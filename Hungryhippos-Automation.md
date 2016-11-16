@@ -80,7 +80,9 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
  ./vagrant_init_caller.sh arg1 arg2 arg3
 
  where arg1 = number of nodes to be created
+
        arg2 = number of zookeeper
+
        arg3 = digital_ocean or virtual_box 
 
 
