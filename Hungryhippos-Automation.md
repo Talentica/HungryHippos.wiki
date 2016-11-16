@@ -66,3 +66,10 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
    CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
 
    GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
+
+## Generating digital ocean token
+ follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
+
+
+
+
