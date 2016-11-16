@@ -71,5 +71,3 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
  follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
 
 
-
-
