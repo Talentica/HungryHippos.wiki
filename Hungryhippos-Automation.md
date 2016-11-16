@@ -80,6 +80,7 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 
 ## start execution
    Execute below command from hungryhippos setup folder
+
  ./vagrant_init_caller.sh arg1 arg2 arg3
 
  where arg1 = number of nodes to be created
@@ -90,6 +91,7 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 
 ## Deleting droplets
    Execute below command from hungryhippos setup folder
+
    NODENUM=1 ZOOKEEPERNUM=1 PROVIDER=digital_ocean vagrant destroy
  
 
