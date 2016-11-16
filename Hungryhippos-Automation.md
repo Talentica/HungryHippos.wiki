@@ -14,7 +14,7 @@
 7) mysql 5.5.50
 
 
-## Installing ruby
+### Installing ruby
 sudo apt-get install ruby-full
 
 ## Configuring Chef-solo
