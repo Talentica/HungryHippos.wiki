@@ -70,6 +70,8 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 ### Generating digital ocean token
  follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
 
+Note: If there is already a ssh key named as Vagrant at location setting -> security -> ssh keys, then for the first time installation remove it. For installing it from another machine, you should use same ssh keys because Vagrant-digital ocean plugin use the existing Vagrant key. 
+
 # **Hungryhippos Automation Setup and execution**
 
 1) Copy Hungryhippos automation folder to any location
@@ -85,6 +87,7 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 
        arg3 = digital_ocean or virtual_box 
 
-
+## Deleting droplets
+   NODENUM=1 ZOOKEEPERNUM=1 PROVIDER=digital_ocean vagrant destroy
  
 
