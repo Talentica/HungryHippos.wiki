@@ -1,0 +1,60 @@
+# **Prerequisite**
+1) jdk 1.8
+2) Ruby 1.9
+3) Chef-solo  12.12.15
+4) Vagrant 1.8.5
+5) vagrant-digitalocean plugin (0.9.1)
+6) vagrant-triggers plugin (0.5.3)
+7) mysql 5.5.50
+
+
+## Installing ruby
+sudo apt-get install ruby-full
+
+## Configuring Chef-solo
+  Reference: https://www.youtube.com/watch?v=13CqboU0ijI
+
+1) Install chef with single command line
+   curl -L https://www.opscode.com/chef/install.sh | bash
+
+2) check chef-solo installation version
+   chef-solo -v
+
+## Configuring Vagrant
+    Reference: https://www.digitalocean.com/community/tutorials/how-to-use-digitalocean-as-your-provider-in-vagrant-on-an-ubuntu-12-10-vps
+
+1) installation of virtual box
+   sudo apt-get install dpkg-dev virtualbox-dkms
+
+2) wget https://releases.hashicorp.com/vagrant/1.8.5/vagrant_1.8.5_x86_64.deb
+
+3) dpkg -i vagrant_x.x.x_xxxx.deb
+
+4) sudo apt-get install linux-headers-$(uname -r)
+
+## For using trigger in vagrant script
+   vagrant plugin install vagrant-triggers
+
+5) sudo dpkg-reconfigure virtualbox-dkms
+
+## Generate ssh key
+   ssh-keygen -t rsa
+
+## Installing vagrant-digitalocean plugin
+1) vagrant plugin install vagrant-digitalocean
+
+2) vagrant box add digital_ocean https://github.com/smdahlen/vagrant-digitalocean/raw/master/box/digital_ocean.box
+
+## Installing Mysql
+Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04
+1) sudo apt-get update
+
+2) sudo apt-get install mysql-server
+
+3) sudo mysql_secure_installation
+
+4) sudo mysql_install_db
+
+5) For accessing mysql from remote machine, execute below lines in mysql
+   CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
+   GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
