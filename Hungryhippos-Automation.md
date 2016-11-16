@@ -1,10 +1,16 @@
 # **Prerequisite**
 1) jdk 1.8
+
 2) Ruby 1.9
+
 3) Chef-solo  12.12.15
+
 4) Vagrant 1.8.5
+
 5) vagrant-digitalocean plugin (0.9.1)
+
 6) vagrant-triggers plugin (0.5.3)
+
 7) mysql 5.5.50
 
 
@@ -47,6 +53,7 @@ sudo apt-get install ruby-full
 
 ## Installing Mysql
 Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04
+
 1) sudo apt-get update
 
 2) sudo apt-get install mysql-server
@@ -57,4 +64,5 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 
 5) For accessing mysql from remote machine, execute below lines in mysql
    CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
+
    GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
