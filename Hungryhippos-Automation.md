@@ -63,6 +63,7 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 4) sudo mysql_install_db
 
 5) For accessing mysql from remote machine, execute below lines in mysql
+
    i. CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
 
    ii. GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
