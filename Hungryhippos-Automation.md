@@ -15,6 +15,8 @@
 
 8) jq (json parser)
 
+9)
+
 
 ### Installing ruby
 sudo apt-get install ruby-full
@@ -82,6 +84,10 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
     sudo apt-get update
 
     sudo apt-get install jq
+
+### Installing bc
+
+    apt-get install bc
 
 ### Generating digital ocean token
  follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
