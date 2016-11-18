@@ -63,9 +63,18 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 4) sudo mysql_install_db
 
 5) For accessing mysql from remote machine, execute below lines in mysql
-   CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
+   i. CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
 
-   GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
+   ii. GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
+
+   iii. run the command vim /etc/mysql/my.cnf
+
+   iv. comment bind-address = 127.0.0.1 using the # symbol
+
+   v.  restart your mysql server once using below command. 
+       service mysql restart
+
+  
 
 ### Generating digital ocean token
  follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
@@ -78,8 +87,8 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 
 2) Open vagrant_functions.rb and assign your digital ocean token to  variable provider.token
 
-## start execution
-   Execute below command from hungryhippos setup folder
+## Hungryhippos environment setup
+   Execute below command from hungryhippos setup folder to setup environment for hungryhippos.
 
  ./vagrant_init_caller.sh arg1 arg2 arg3
 
@@ -88,6 +97,17 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
        arg2 = number of zookeeper
 
        arg3 = digital_ocean or virtual_box 
+
+## Hungryhippos automation setup configuration
+
+Change the values in json file hungryhippos_operations_conf.json before execution.
+
+
+
+
+
+ 
+
 
 ## Deleting droplets
    Execute below command from hungryhippos setup folder
