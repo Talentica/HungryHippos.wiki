@@ -13,6 +13,8 @@
 
 7) mysql 5.5.50
 
+8) jq (json parser)
+
 
 ### Installing ruby
 sudo apt-get install ruby-full
@@ -75,7 +77,11 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
    v.  restart your mysql server once using below command. 
        service mysql restart
 
-  
+### Installing jq - json parser
+
+    sudo apt-get update
+
+    sudo apt-get install jq
 
 ### Generating digital ocean token
  follow steps in https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2 to generate digital ocean token. 
@@ -101,10 +107,19 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 
 ## Hungryhippos automation setup configuration
 
-Change the values in json file hungryhippos_operations_conf.json before execution.
+1) Change the values in json file hungryhippos_operations_conf.json before execution.
 
+2) Import mysql dump ddl/hungryhippos_tester on any machine by using below commands. IP of mysql machine and credentials should be provided in above json file.
 
+  In mysql,
 
+  CREATE DATABASE hungryhippos_tester;
+
+  log out from mysql and execute,
+
+  mysql -u root -proot hungryhippos_tester  < hungryhippos_tester.sql
+
+3) Place all required files of hungryhippos build in distr_original.
 
 
  
