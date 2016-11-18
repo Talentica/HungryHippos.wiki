@@ -127,7 +127,10 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 
 3) Place all required files of hungryhippos build in distr_original.
 
-
+## Execute hungryhippos job
+   Execute below command from hungryhippos automation setup.  
+ 
+ ./hungryhippos_operations.sh
  
 
 
