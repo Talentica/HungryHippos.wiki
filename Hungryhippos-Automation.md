@@ -101,6 +101,17 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 2) Open vagrant_functions.rb and assign your digital ocean token to  variable provider.token
 
 ## Hungryhippos environment setup
+
+1) Naming nodes
+
+  Open file vagrant_functions.rb file and replace hh with required node name format
+
+                        config.vm.define "hh-#{i}" do |node|
+
+                                node_name="hh-#{i}"
+ 
+   NOTE: the new name replacing hh, should be only text, there should not be any other number or any other special symbol except hyphen ( - ) .
+
    Execute below command from hungryhippos setup folder to setup environment for hungryhippos.
 
  ./vagrant_init_caller.sh arg1 arg2 arg3
