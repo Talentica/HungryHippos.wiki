@@ -153,3 +153,31 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
    NODENUM=[no of nodes] ZOOKEEPERNUM=[no of zookeeper] PROVIDER=[digital_ocean|virtual_box] vagrant destroy
  
 
+## Hadoop automation setup configuration
+
+1) Change the values in json file hadoop_conf.json before execution.
+
+2) Import mysql dump ddl/hungryhippos_tester on any machine by using below commands. IP of mysql machine and credentials should be provided in above json file.
+
+  In mysql,
+
+  CREATE DATABASE hungryhippos_tester;
+
+  log out from mysql and execute,
+
+  mysql -u root -proot hungryhippos_tester  < hungryhippos_tester.sql
+
+
+## Execute hadoop job
+   Execute below command from hungryhippos automation setup.  
+ 
+ ./hungryhippos_operations.sh
+ 
+
+
+## Deleting droplets
+   Execute below command from hungryhippos setup folder
+
+   NODENUM=[no of nodes] vagrant destroy
+
+
