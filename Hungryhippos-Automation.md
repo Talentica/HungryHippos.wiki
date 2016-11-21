@@ -15,7 +15,7 @@
 
 8) jq (json parser)
 
-9)
+9) bc
 
 
 ### Installing ruby
