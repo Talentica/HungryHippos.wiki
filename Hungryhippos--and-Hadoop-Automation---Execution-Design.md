@@ -5,7 +5,7 @@
 
 2. vagrant_init_caller.sh calls Vagrantfile
 
-3. Vagrantfile calls vagrant_functions.rb which creates multiple nodes and install chef cookbooks on each node.
+3. Vagrantfile calls vagrant_functions.rb which creates multiple nodes and install chef cookbooks ( located at chef/src/cookbooks ) on each node.
 
 
 ### Hungryhippos Automation: 
