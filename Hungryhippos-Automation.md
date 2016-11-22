@@ -71,7 +71,7 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql
 
    i. CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
 
-   ii. GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';
+   ii. GRANT ALL PRIVILEGES ON \*.\* TO 'root'@'%';
 
    iii. run the command vim /etc/mysql/my.cnf
 
