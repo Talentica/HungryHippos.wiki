@@ -42,9 +42,6 @@ sudo apt-get install ruby-full
 
 4) sudo apt-get install linux-headers-$(uname -r)
 
-## For using trigger in vagrant script
-   vagrant plugin install vagrant-triggers
-
 5) sudo dpkg-reconfigure virtualbox-dkms
 
 ### Generate ssh key
@@ -54,6 +51,10 @@ sudo apt-get install ruby-full
 1) vagrant plugin install vagrant-digitalocean
 
 2) vagrant box add digital_ocean https://github.com/smdahlen/vagrant-digitalocean/raw/master/box/digital_ocean.box
+
+### For using trigger in vagrant script
+   vagrant plugin install vagrant-triggers
+
 
 ### Installing Mysql
 Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04
