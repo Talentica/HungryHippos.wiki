@@ -57,17 +57,11 @@ sudo apt-get install ruby-full
 
 
 ### Installing Mysql
-Reference: https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04
+Reference: http://askubuntu.com/questions/763240/is-it-possible-to-install-mysql-5-5-or-5-6-on-ubuntu-16-04
 
-1) sudo apt-get update
+1) Please refer 'Installing Mysql 5.5' wiki page and then follow below steps.
 
-2) sudo apt-get install mysql-server
-
-3) sudo mysql_secure_installation
-
-4) sudo mysql_install_db
-
-5) For accessing mysql from remote machine, execute below lines in mysql
+2) For accessing mysql from remote machine, execute below lines in mysql
 
    i. CREATE USER 'root'@'%' IDENTIFIED BY 'root1234';
 
