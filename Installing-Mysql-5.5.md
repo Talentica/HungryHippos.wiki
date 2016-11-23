@@ -75,6 +75,8 @@ sudo bin/mysqladmin -u root password '111111'
 
 sudo /etc/init.d/mysql.server start
 
+If it gets failed, then also continue with next steps.
+
 ##  Stop mysql server
 
 sudo /etc/init.d/mysql.server stop
