@@ -91,7 +91,7 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 
 # **Hungryhippos Automation Setup and execution**
 
-1) Copy Hungryhippos automation folder to any location
+1) Copy Hungryhippos automation folder to any location from git branch "remotes/origin/hungryhippos_automation".
 
 2) Open vagrant_functions.rb and assign your digital ocean token to  variable provider.token
 
