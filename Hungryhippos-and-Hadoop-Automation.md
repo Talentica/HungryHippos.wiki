@@ -173,6 +173,6 @@ Note: If there is already a ssh key named as Vagrant at location setting -> secu
 ## Deleting droplets
    Execute below command from hungryhippos setup folder
 
-   NODENUM=[no of nodes] vagrant destroy
+   NODENUM=[no of nodes] PROVIDER=[digital_ocean|virtual_box]  vagrant destroy
 
 
